@@ -30,7 +30,7 @@ jobs:
         with:
           persist-credentials: false
       - name: hol-plugin-scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@1fb7eef6f7387abd0512e91ee8f336ac8bf07c95 # v1.2.789
+        uses: hashgraph-online/ai-plugin-scanner-action@66a786b6ae4d10838e8e019102e2313e59909e28 # v1.2.824
         with:
           plugin_dir: "."
           mode: scan
